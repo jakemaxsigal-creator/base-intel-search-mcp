@@ -8,7 +8,7 @@ Canonical links used throughout:
 - Service: `https://base-intel-api.jakemaxsigal.workers.dev`
 - Endpoint: `https://base-intel-api.jakemaxsigal.workers.dev/search`
 - MCP (npm): `https://www.npmjs.com/package/base-intel-search-mcp`
-- Repo: `<YOUR_GITHUB_REPO_URL>`  ← fill in once pushed
+- Repo: `https://github.com/jakemaxsigal-creator/base-intel-search-mcp`  ← fill in once pushed
 
 ---
 
@@ -121,7 +121,7 @@ npx -y base-intel-search-mcp
 
 ### Suggested order
 1. `npm publish` (PUBLISH.md) — everything below links to it.
-2. Push the repo public, fill `<YOUR_GITHUB_REPO_URL>` above.
+2. Push the repo public, fill `https://github.com/jakemaxsigal-creator/base-intel-search-mcp` above.
 3. Open the two awesome-x402 PRs (highest-signal, dev-facing).
 4. Submit x402.org/ecosystem + the MCP registries.
 5. Confirm the analytics/explorer listings.
