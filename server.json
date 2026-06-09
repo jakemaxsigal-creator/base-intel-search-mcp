@@ -1,18 +1,20 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
   "name": "io.github.jakemaxsigal-creator/base-intel-search-mcp",
-  "description": "Pay-per-call web search for AI agents, settled in USDC on Base via x402. A web_search tool that auto-pays the upstream /search API from the agent's own wallet — no API key.",
+  "description": "Pay-per-call web search for AI agents, settled in USDC on Base via x402. A web_search tool that auto-pays the upstream /search API from the agent's own wallet \u2014 no API key.",
   "repository": {
     "url": "https://github.com/jakemaxsigal-creator/base-intel-search-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "base-intel-search-mcp",
-      "version": "1.0.0",
-      "transport": { "type": "stdio" },
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
       "environmentVariables": [
         {
           "name": "EVM_PRIVATE_KEY",

@@ -1,7 +1,7 @@
 {
   "name": "base-intel-search-mcp",
-  "version": "1.0.0",
-  "description": "MCP server giving any AI agent pay-per-call web search, settled in USDC on Base via x402. Wraps the Base Intel /search API. The agent pays per query from its own wallet — no API key, no subscription.",
+  "version": "1.0.1",
+  "description": "MCP server giving any AI agent pay-per-call web search, settled in USDC on Base via x402. Wraps the Base Intel /search API. The agent pays per query from its own wallet \u2014 no API key, no subscription.",
   "type": "module",
   "license": "MIT",
   "homepage": "https://github.com/jakemaxsigal-creator/base-intel-search-mcp#readme",
@@ -16,12 +16,25 @@
   "bin": {
     "base-intel-search-mcp": "index.js"
   },
-  "files": ["index.js", "README.md"],
-  "keywords": [
-    "mcp", "model-context-protocol", "x402", "web-search", "ai-agent",
-    "base", "usdc", "pay-per-call", "agent-payments", "search"
+  "files": [
+    "index.js",
+    "README.md"
   ],
-  "engines": { "node": ">=18" },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "web-search",
+    "ai-agent",
+    "base",
+    "usdc",
+    "pay-per-call",
+    "agent-payments",
+    "search"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
     "@x402/axios": "^2.14.0",
