@@ -1,0 +1,38 @@
+# Smithery configuration — https://smithery.ai/docs
+# Lets Smithery install + run this MCP server over stdio.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - evmPrivateKey
+    properties:
+      evmPrivateKey:
+        type: string
+        title: EVM Private Key
+        description: >-
+          Private key of a wallet you control that pays per query (~$0.015 USDC
+          per call on Base). Fund it with a few dollars of USDC + a little ETH
+          for gas. Use a dedicated low-balance wallet, never your main one.
+      searchApiUrl:
+        type: string
+        title: Search API URL
+        default: https://base-intel-api.jakemaxsigal.workers.dev
+        description: Override the Base Intel /search endpoint (optional).
+      x402Network:
+        type: string
+        title: x402 Network
+        default: eip155:8453
+        description: Payment network (default Base mainnet).
+  commandFunction: |
+    (config) => ({
+      command: 'npx',
+      args: ['-y', 'base-intel-search-mcp'],
+      env: {
+        EVM_PRIVATE_KEY: config.evmPrivateKey,
+        SEARCH_API_URL: config.searchApiUrl || 'https://base-intel-api.jakemaxsigal.workers.dev',
+        X402_NETWORK: config.x402Network || 'eip155:8453'
+      }
+    })
+  exampleConfig:
+    evmPrivateKey: "0xYOUR_PAYING_WALLET_PRIVATE_KEY"

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.jakemaxsigal-creator/base-intel-search-mcp",
+  "description": "Pay-per-call web search for AI agents, settled in USDC on Base via x402. A web_search tool that auto-pays the upstream /search API from the agent's own wallet — no API key.",
+  "repository": {
+    "url": "https://github.com/jakemaxsigal-creator/base-intel-search-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "base-intel-search-mcp",
+      "version": "1.0.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "EVM_PRIVATE_KEY",
+          "description": "Private key of the wallet that pays per query (USDC on Base, ~$0.015/call). Use a dedicated low-balance wallet.",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "SEARCH_API_URL",
+          "description": "Override the Base Intel /search endpoint (optional).",
+          "isRequired": false
+        },
+        {
+          "name": "X402_NETWORK",
+          "description": "Payment network (default eip155:8453, Base mainnet).",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
